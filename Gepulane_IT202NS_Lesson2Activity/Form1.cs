@@ -79,5 +79,33 @@ namespace Gepulane_IT202NS_Lesson2Activity
         {
 
         }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        public void reset_info()
+        {
+            textBox1.Clear();
+            comboBox1.Text = string.Empty;
+            textBox2.Clear();
+            textBox3.Clear();
+            dateTimePicker1.Value = DateTime.Now;
+            textBox4.Clear();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            reset_info();
+            textBox1.Focus();
+
+        }
+
+        private void SubmitButton_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Submitted Successfully");
+            reset_info();
+        }
     }
 }
