@@ -104,8 +104,24 @@ namespace Gepulane_IT202NS_Lesson2Activity
 
         private void SubmitButton_Click(object sender, EventArgs e)
         {
+            string course_no, course_code, course_desc, unit_lec, unit_lab, time, day;
+            listBox1.Items.Add(textBox5.Text);
+            listBox2.Items.Add(textBox7.Text);
+            listBox3.Items.Add(textBox12.Text);
+            listBox4.Items.Add(textBox10.Text);
+            listBox5.Items.Add(textBox20.Text);
+            listBox7.Items.Add(textBox18.Text);
+            listBox8.Items.Add(textBox16.Text);
+
+
+
             MessageBox.Show("Submitted Successfully");
             reset_info();
+        }
+
+        private void listBox2_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
